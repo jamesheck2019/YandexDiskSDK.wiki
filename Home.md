@@ -5,7 +5,7 @@ Welcome to the YandexSDK wiki!
 `Help:`
 [https://github.com/jamesheck2019/YandexSDK/wiki](https://github.com/jamesheck2019/YandexSDK/wiki)<br>
 
-List of functions:
+# List of functions:
 [https://github.com/jamesheck2019/YandexSDK/blob/master/IClient.cs](https://github.com/jamesheck2019/YandexSDK/blob/master/IClient.cs)
 
 # Code simple:
