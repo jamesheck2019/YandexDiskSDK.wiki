@@ -66,11 +66,19 @@ Dim Clnt As YandexSDK.IClient = New YandexSDK.ZClient("token_xxxxxx",YClient.Des
 ```
 **list root files/folders**
 ``vb
-Dim rslt = Await YandexClient.ListAllFilesAndFolders("", utilities.Fields._embedded, 20, 0, True, Nothing, utilities.Sort.name)
+Dim rslt = Await Clnt.ListAllFilesAndFolders("", utilities.Fields._embedded, 20, 0, True, Nothing, utilities.Sort.name)
 For Each fle In rslt.FilesList
     DataGridView1.Rows.Add(fle.Name, fle.PublicUrl, fle.Path, fle.PreviewUrl)
 Next
 For Each fld In rslt.FoldersList
     DataGridView1.Rows.Add(fld.Name, fld.PublicUrl, fld.Path, fld.PreviewUrl)
 Next
+```
+**create new folder**
+```vb
+ Dim rslt = Await Clnt.CreateNewFolder(Nothing, "thefoldername")
+```
+**delete file**
+```vb
+Dim rslt = Await Clnt.DeleteFile("/mymu.mp3")
 ```
