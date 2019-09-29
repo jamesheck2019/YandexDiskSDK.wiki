@@ -51,9 +51,12 @@ Welcome to the YandexSDK wiki!
 
 
 # Code simple:
-```vb.net
-Dim Client As YandexSDK.IClient = New YandexSDK.YClient("xxxxxxxxxxxx", YClient.DestinationType.disk)
-Dim GTokn= YandexSDK.GetToken.Get_Token(GetToken.ResponseType.code, "xxxxxxxx")
-Dim rslt = Await Client.UserInfo()
-Dim rslt = Await Client.ListAllFilesAndFolders("/", YdXutilities.Fields._embedded, Nothing, Nothing, True, Nothing, YdXutilities.Sort.name)
+**set client**
+```vb
+Dim Clnt As YandexSDK.IClient = New YandexSDK.ZClient("token_xxxxx",YClient.DestinationType.disk)
+```
+**set client with proxy**
+```vb
+Dim m_proxy = New ZohoDocsSDK.ProxyConfig With {.SetProxy = True, .ProxyIP = "172.0.0.0", .ProxyPort = 80, .ProxyUsername = "usr", .ProxyPassword = "pas"}
+Dim Clnt As YandexSDK.IClient = New YandexSDK.ZClient("token_xxxxxx",YClient.DestinationType.disk,m_proxy)
 ```
