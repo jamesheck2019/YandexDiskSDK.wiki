@@ -51,6 +51,10 @@ Welcome to the YandexSDK wiki!
 
 
 # Code simple:
+**get token**
+```vb
+Dim tkn = YandexDiskSDK.GetToken.OneYearToken(utilities.ResponseType.token, "ClientID_xxxxxx")
+```
 **set client**
 ```vb
 Dim Clnt As YandexSDK.IClient = New YandexSDK.ZClient("token_xxxxx",YClient.DestinationType.disk)
