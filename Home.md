@@ -7,8 +7,48 @@ Welcome to the YandexSDK wiki!
 `Help:`
 [https://github.com/jamesheck2019/YandexSDK/wiki](https://github.com/jamesheck2019/YandexSDK/wiki)<br>
 
+
+**Features**
+* Assemblies for .NET 4.5.2 and .NET Standard 2.0
+* Just one external reference (Newtonsoft.Json)
+* Easy installation using NuGet
+* Upload/Download tracking support
+* Proxy Support
+* Upload/Download cancellation support
+
 # List of functions:
-[https://github.com/jamesheck2019/YandexSDK/blob/master/IClient.cs](https://github.com/jamesheck2019/YandexSDK/blob/master/IClient.cs)
+* ListAllFiles
+* DeleteFile
+* DownloadFile
+* DownloadFileAsStream
+* Upload
+* UploadRemoteFile
+* CheckIfFileFolderExists
+* PreviewFile
+* DeleteFolder
+* DownloadFolderAsZip
+* CreateNewFolder
+* ListAllFilesAndFolders
+* TrashFileFolder
+* MoveAndRenameFileFolder
+* CopyAndRenameFileFolder
+* PublishFileFolder
+* UnPublishFileFolder
+* GetFileFolderMetadata
+* RenameFileFolder
+* ListAllSharedLinksOfUser
+* UserInfo
+* AddMetaForFile
+* ListLatestUploadedFiles
+* GetDownloadUrl
+* EmptyTrash
+* RestoringFileorFolderFromTrash
+* CopyingMovingDeletingUrluploadingOperationStatus
+* ListPublicLink
+* GetDownloadUrlOfFileInPublicFolder
+* DownloadFileFromPublicFolder
+
+
 
 # Code simple:
 ```vb.net
