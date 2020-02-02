@@ -64,7 +64,7 @@ Welcome to the YandexSDK wiki!
 
 
 # CodeMap:
-![codemap](https://i.postimg.cc/sxWfpyrm/yd-codemap.png)
+![codemap](https://i.postimg.cc/0Q9Kc3Hv/yd-codemap.png)
 
 
 # Code simple:
