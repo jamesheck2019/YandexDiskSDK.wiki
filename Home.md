@@ -1,4 +1,4 @@
-Welcome to the YandexSDK wiki!
+## YandexSDK
 
 `Download:`
 [https://github.com/jamesheck2019/YandexSDK/releases](https://github.com/jamesheck2019/YandexSDK/releases)<br>
