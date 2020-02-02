@@ -17,37 +17,54 @@ Welcome to the YandexSDK wiki!
 * Upload/Download cancellation support
 
 # List of functions:
-* ListAllFiles
-* DeleteFile
-* DownloadFile
-* DownloadFileAsStream
-* Upload
-* UploadRemoteFile
-* CheckIfFileFolderExists
-* PreviewFile
-* DeleteFolder
-* DownloadFolderAsZip
-* CreateNewFolder
-* ListAllFilesAndFolders
-* TrashFileFolder
-* MoveAndRenameFileFolder
-* CopyAndRenameFileFolder
-* PublishFileFolder
-* UnPublishFileFolder
-* GetFileFolderMetadata
-* RenameFileFolder
-* ListAllSharedLinksOfUser
-* UserInfo
-* AddMetaForFile
-* ListLatestUploadedFiles
-* GetDownloadUrl
-* EmptyTrash
-* RestoringFileorFolderFromTrash
-* CopyingMovingDeletingUrluploadingOperationStatus
-* ListPublicLink
-* GetDownloadUrlOfFileInPublicFolder
-* DownloadFileFromPublicFolder
+**Token**
+1. OneYearToken
+1. GetTokenFromCode
 
+**Mine**
+1. UserInfo
+1. CheckOperationStatus
+1. ListLatestUploadedFiles
+
+**Items**
+1. ListAllFiles
+1. List
+1. FD_Move
+1. FD_Copy
+1. FD_Rename
+1. FD_Trash
+1. FD_Delete
+1. D_Create
+1. F_GetDownloadUrl
+1. FD_Privacy
+1. FD_Metadata
+1. F_Download
+1. F_DownloadLarge
+1. F_DownloadAsStream
+1. D_DownloadAsZip
+1. Upload
+1. UploadRemotely
+1. FD_Exists
+1. GetThumbnail
+1. FD_AddTag
+
+**RecycleBin**
+1. List
+1. EmptyTrashBin
+1. Restore
+
+**Sharing**
+1. ListAllSharedLinks
+1. PublicFolderContents
+1. GetDownloadUrlOfFileInPublicFolder
+1. PublicUrlToPublicKey
+1. Metadata
+1. PublicUrlToDirectUrl
+1. DownloadPublicFile
+
+
+# CodeMap:
+![codemap](https://i.postimg.cc/sxWfpyrm/yd-codemap.png)
 
 
 # Code simple:
