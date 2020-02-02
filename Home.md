@@ -8,7 +8,7 @@ Welcome to the YandexSDK wiki!
 [https://github.com/jamesheck2019/YandexSDK/wiki](https://github.com/jamesheck2019/YandexSDK/wiki)<br>
 
 
-**Features**
+# Features
 * Assemblies for .NET 4.5.2 and .NET Standard 2.0
 * Just one external reference (Newtonsoft.Json)
 * Easy installation using NuGet
